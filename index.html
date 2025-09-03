@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ótica Vitorino — Promoção: Air Fryer Elgin Start Fry</title>
+  <meta name="description" content="Só hoje (03/09/2025): faça sua consulta na Ótica Vitorino e concorra a uma Air Fryer Elgin Start Fry. Agende agora pelo WhatsApp!">
+  <meta name="theme-color" content="#D7141A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --red: #d7141a;
+      --red-dark: #a80f13;
+      --black: #0e0e10;
+      --gray-900: #141418;
+      --gray-700: #2a2a31;
+      --gray-500: #5a5a66;
+      --white: #ffffff;
+      --accent: #d0d2d6;
+      --radius: 18px;
+      --shadow: 0 10px 30px rgba(0, 0, 0, .25);
+      --shadow-soft: 0 6px 20px rgba(0, 0, 0, .15);
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html,
+    body {
+      height: 100%
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Arial, "Helvetica Neue", Helvetica, sans-serif;
+      color: var(--white);
+      background: linear-gradient(180deg, var(--black) 0%, #121216 100%);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    img {
+      max-width: 100%;
+      display: block
+    }
+
+    /* NAV */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: saturate(140%) blur(8px);
+      background: rgba(14, 14, 16, .6);
+      border-bottom: 1px solid rgba(255, 255, 255, .06);
+    }
+
+    .nav__wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      letter-spacing: .4px;
+    }
+
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      object-fit: cover;
+      border: 2px solid rgba(255, 255, 255, .15);
+      box-shadow: var(--shadow-soft);
+      background: #000;
+    }
+
+    .brand span {
+      font-size: 1.05rem
+    }
+
+    .nav__links {
+      display: flex;
+      gap: 20px;
+      align-items: center
+    }
+
+    .nav__links a {
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: .95rem;
+      color: #f1f1f4;
+    }
+
+    /* CTA PRINCIPAL */
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(180deg, var(--red) 0%, var(--red-dark) 100%);
+      border: 1px solid rgba(0, 0, 0, .3);
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 14px;
+      font-weight: 800;
+      font-family: "Montserrat", sans-serif;
+      letter-spacing: .3px;
+      box-shadow: 0 6px 18px rgba(215, 20, 26, .4);
+      transition: transform .2s ease, box-shadow .2s ease;
+      cursor: pointer;
+    }
+
+    .cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(215, 20, 26, .45);
+      background: linear-gradient(180deg, var(--red) 0%, var(--red-dark) 100%) !important;
+    }
+
+    .cta:active {
+      transform: translateY(0);
+    }
+
+    /* OUTROS BOTÕES */
+    .badge,
+    .close,
+    #open-reg,
+    #open-reg-2 {
+      cursor: pointer;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+
+    .badge:hover,
+    .close:hover,
+    #open-reg:hover,
+    #open-reg-2:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(255, 255, 255, .15);
+    }
+
+    .product-card .badge {
+      cursor: default !important;
+      transition: none !important;
+      transform: none !important;
+      box-shadow: none !important;
+    }
+
+    .product-card .badge:hover {
+      transform: none !important;
+      box-shadow: none !important;
+    }
+
+    /* HAMB */
+    .hamb {
+      display: none;
+      background: transparent;
+      border: 0;
+      width: 44px;
+      height: 44px;
+      border-radius: 10px
+    }
+
+    .hamb span,
+    .hamb::before,
+    .hamb::after {
+      content: "";
+      display: block;
+      height: 2px;
+      width: 22px;
+      margin: 6px auto;
+      background: #fff;
+      border-radius: 2px
+    }
+
+    /* HERO */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(1200px 600px at 90% -10%, rgba(215, 20, 26, .28), transparent 60%), radial-gradient(900px 500px at -10% 10%, rgba(255, 255, 255, .07), transparent 60%), linear-gradient(180deg, #16161b 0%, #0f0f13 70%);
+      border-bottom: 1px solid rgba(255, 255, 255, .06);
+    }
+
+    .hero__wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 20px 36px;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(215, 20, 26, .15);
+      color: #ffdede;
+      font-weight: 700;
+      font-size: .85rem;
+      border: 1px solid rgba(215, 20, 26, .35)
+    }
+
+    .timer {
+      font-variant-numeric: tabular-nums;
+      display: inline-flex;
+      gap: 8px
+    }
+
+    .hero h1 {
+      font-family: "Montserrat", sans-serif;
+      font-size: clamp(1.8rem, 2.8vw + 1rem, 3.25rem);
+      line-height: 1.05;
+      margin: 16px 0 12px;
+      letter-spacing: .2px;
+      font-weight: 800;
+    }
+
+    .hero p {
+      color: #d9dbe2;
+      font-size: clamp(1rem, .4vw + .9rem, 1.15rem);
+      margin: 0 0 18px
+    }
+
+    .hero__ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center
+    }
+
+    .subnote {
+      font-size: .9rem;
+      color: #cdd0d6
+    }
+
+    .product-card {
+      border: 1px solid rgba(255, 255, 255, .06);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow-soft)
+    }
+
+    .product-card .frame {
+      background: transparent;
+      border: none;
+      padding: 0;
+      box-shadow: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .product-card .frame img {
+      border-radius: 20px;
+      object-fit: cover;
+      max-height: 320px;
+      width: auto;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .product-card .frame img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      background: linear-gradient(180deg, #221616, #1a1a20);
+      padding: 8px 12px;
+      border: 1px solid rgba(255, 255, 255, .08);
+      border-radius: 12px;
+      color: #eaeaf1
+    }
+
+    /* SECTIONS */
+    section {
+      scroll-margin-top: 84px
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 42px 20px
+    }
+
+    .section-title {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.4rem, 1.2vw + 1rem, 2rem);
+      margin: 0 0 14px
+    }
+
+    /* Cor do título do regulamento */
+    #reg-title {
+      color: #fdeef1;
+      /* exemplo: rosa avermelhado */
+    }
+
+    /* Cor do botão fechar */
+    .close {
+      background: #d7141a;
+      /* fundo vermelho */
+      color: #fff;
+      /* texto branco */
+      border: 1px solid #a80f13;
+      border-radius: 4px;
+    }
+
+    /* Hover do botão fechar */
+    .close:hover {
+      background: #a80f13;
+      color: #fff;
+    }
+
+
+    .lead {
+      color: #d7d9e0
+    }
+
+    .grid-2 {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+    }
+
+    #airfryer .grid-2>figure {
+      align-self: center;
+    }
+
+    #airfryer .grid-2>figure img {
+      display: block;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: linear-gradient(180deg, #1a1b21, #131419);
+      border: 1px solid rgba(255, 255, 255, .06);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow-soft)
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px
+    }
+
+    .feature {
+      background: #121218;
+      border: 1px solid rgba(255, 255, 255, .06);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px
+    }
+
+    .step {
+      border: 1px solid rgba(255, 255, 255, .06);
+      border-radius: 16px;
+      padding: 18px;
+      background: #111116
+    }
+
+    .step .n {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: inline-grid;
+      place-items: center;
+      font-weight: 800;
+      background: linear-gradient(180deg, var(--red), var(--red-dark));
+      box-shadow: 0 6px 16px rgba(215, 20, 26, .4);
+      margin-bottom: 8px
+    }
+
+    /* CONTACT */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.4fr .6fr;
+      gap: 16px
+    }
+
+    .info-item {
+      display: flex;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px dashed rgba(255, 255, 255, .08)
+    }
+
+    .info-item:last-child {
+      border-bottom: 0
+    }
+
+    .contact-cta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 24px 20px;
+      border-top: 1px solid rgba(255, 255, 255, .08);
+      background: linear-gradient(180deg, #121216, #0e0e10)
+    }
+
+    .footer-wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    .mini {
+      color: #b9bdc7;
+      font-size: .9rem
+    }
+
+    /* MODAL */
+    .modal {
+      border: none;
+      background: rgba(0, 0, 0, 0.4);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      padding: 0;
+    }
+
+    .modal[open] {
+      display: grid
+    }
+
+    .modal__card {
+      max-width: 760px;
+      width: 100%;
+      background: #121219;
+      border: 1px solid rgba(255, 255, 255, .08);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+      z-index: 100;
+    }
+
+    .modal__header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px
+    }
+
+    /* MEDIA QUERIES */
+    @media (max-width:980px) {
+      .hero__wrap {
+        grid-template-columns: 1fr
+      }
+
+      .steps {
+        grid-template-columns: 1fr
+      }
+
+      .features {
+        grid-template-columns: 1fr
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr
+      }
+    }
+
+    @media (max-width:860px) {
+      .nav__links {
+        position: fixed;
+        inset: 64px 16px auto 16px;
+        background: #15151b;
+        border: 1px solid rgba(255, 255, 255, .08);
+        border-radius: 16px;
+        padding: 16px;
+        display: none;
+        flex-direction: column
+      }
+
+      .hamb {
+        display: inline-block
+      }
+
+      .nav__links.show {
+        display: flex
+      }
+
+      .nav__links a {
+        width: 100%
+      }
+    }
+
+    /* Melhorias extras de responsividade */
+    @media (max-width: 720px) {
+      #airfryer .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      #airfryer figure {
+        order: -1;
+        margin-bottom: 16px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero__wrap {
+        padding: 42px 16px 28px;
+        gap: 20px;
+      }
+
+      .hero__ctas {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero__ctas .cta,
+      .hero__ctas .badge {
+        width: 100%;
+        text-align: center;
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .steps {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-cta {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .contact-cta .cta,
+      .contact-cta .badge {
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .footer-wrap {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+    }
+
+    /* Ajuste global para arredondar a imagem */
+    #airfryer figure img {
+      border-radius: 20px;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    /* Layout responsivo mobile */
+    @media (max-width: 720px) {
+      #airfryer .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+      }
+
+      /* Imagem ocupa as 3 colunas da primeira linha */
+      #airfryer figure {
+        grid-column: span 3;
+        order: -1;
+        /* mantém a imagem primeiro */
+      }
+
+      /* Features distribuídas em 3 colunas */
+      #airfryer .features {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      /* Botões ocupam as 3 colunas abaixo */
+      #airfryer .contact-cta {
+        grid-column: span 3;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      #airfryer .contact-cta .cta,
+      #airfryer .contact-cta .badge {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" aria-label="Navegação principal">
+    <div class="nav__wrap">
+      <a href="#topo" class="brand">
+        <img src="otica.jpg" alt="Logo da Ótica Vitorino" />
+        <span>Ótica Vitorino</span>
+      </a>
+      <button class="hamb" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"></button>
+      <div id="menu" class="nav__links" role="menu">
+        <a href="#promocao" role="menuitem">Promoção</a>
+        <a href="#airfryer" role="menuitem">Air Fryer</a>
+        <a href="#como" role="menuitem">Como Participar</a>
+        <a href="#contato" role="menuitem">Contato</a>
+        <a class="cta" href="https://api.whatsapp.com/send?phone=558899048755" target="_blank" rel="noopener" role="menuitem" aria-label="Agendar sua consulta pelo WhatsApp">Agendar no WhatsApp</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="topo" class="hero">
+    <div class="hero__wrap">
+      <div>
+        <span class="eyebrow">
+          🎉 Promoção válida <strong style="margin-left:6px" id="label-hoje">somente hoje</strong>
+          <span class="timer" aria-live="polite" id="countdown"></span>
+        </span>
+        <h1>Agende sua consulta e concorra a uma <span style="color:#ffb5b7">Air Fryer Elgin Start Fry</span>!</h1>
+        <p>Cuide da sua visão na Ótica Vitorino e ainda tenha a chance de levar uma fritadeira elétrica sem óleo: prática, rápida e mais saudável.</p>
+        <div class="hero__ctas">
+          <a class="cta" id="cta-top" href="https://api.whatsapp.com/send?phone=558899048755" target="_blank" rel="noopener" aria-label="Agendar sua consulta agora pelo WhatsApp">📲 Agendar Sua Consulta Agora</a>
+          <button class="badge" id="open-reg">Ver regulamento</button>
+          <div class="subnote">Endereço: R. Padre Corrêa, 1197 — Centro, Ipu-CE (em frente à Macavi)</div>
+        </div>
+      </div>
+      <aside class="product-card" aria-hidden="true">
+        <figure class="frame">
+          <img src="airfryer.jpg" alt="Air Fryer Elgin Start Fry (ilustração genérica)">
+        </figure>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px">
+          <span class="badge">🎁 Sorteio • Start Fry</span>
+          <span class="badge" id="badge-date">03/09/2025</span>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <!-- SECTION: Promo -->
+  <section id="promocao" class="container">
+    <h2 class="section-title">Somente hoje: participe automaticamente do sorteio</h2>
+    <p class="lead">Agendando sua consulta <strong>hoje</strong> (03/09/2025), você já está concorrendo à <strong>Air Fryer Elgin Start Fry</strong>. Consulte e concorra — simples assim!</p>
+  </section>
+
+  <!-- SECTION: Air Fryer -->
+  <section id="airfryer" class="container card">
+    <div class="grid-2" style="grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start">
+      <div>
+        <h3 class="section-title">Destaques da Air Fryer Elgin Start Fry</h3>
+        <p class="lead">Potente, compacta e fácil de limpar — perfeita para o dia a dia.</p>
+        <div class="features" style="margin-top:12px">
+          <div class="feature"><strong>3,5&nbsp;L</strong><br>Capacidade ideal para famílias pequenas.</div>
+          <div class="feature"><strong>1.400&nbsp;W</strong><br>Aquecimento rápido e preparo uniforme.</div>
+          <div class="feature"><strong>80–200&nbsp;°C</strong><br>Controle de temperatura ajustável.</div>
+          <div class="feature"><strong>Timer 60&nbsp;min</strong><br>Aviso sonoro e desligamento automático.</div>
+          <div class="feature"><strong>Antiaderente</strong><br>Cesto com grelha removível, fácil de limpar.</div>
+          <div class="feature"><strong>Compacta</strong><br>Design pensado para ocupar pouco espaço.</div>
+        </div>
+        <div style="margin-top:16px" class="contact-cta">
+          <a class="cta" href="https://api.whatsapp.com/send?phone=558899048755" target="_blank" rel="noopener">Agendar agora</a>
+          <button class="badge" id="open-reg-2">Ver regulamento</button>
+        </div>
+      </div>
+      <figure class="card" style="padding:8px">
+        <img src="airfryer.jpg" alt="Fritadeira elétrica sem óleo (imagem ilustrativa)">
+      </figure>
+    </div>
+  </section>
+
+  <!-- SECTION: Como participar -->
+  <section id="como" class="container">
+    <h3 class="section-title">Como participar</h3>
+    <div class="steps">
+      <div class="step">
+        <div class="n">1</div>
+        <strong>Agende sua consulta hoje</strong>
+        <p class="mini">Clique no botão e fale com a nossa equipe pelo WhatsApp.</p>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <strong>Compareça à Ótica Vitorino</strong>
+        <p class="mini">Endereço: R. Padre Corrêa, 1197 — Centro, Ipu-CE.</p>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <strong>Pronto! Você já concorre</strong>
+        <p class="mini">Seu nome entra automaticamente no sorteio.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Contato -->
+  <section id="contato" class="container card">
+    <div class="contact-grid">
+      <div>
+        <h3 class="section-title">Fale com a Ótica Vitorino</h3>
+        <div class="info-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07A19.5 19.5 0 0 1 3.13 9.81 19.86 19.86 0 0 1 .06 1.18 2 2 0 0 1 2.05 0h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L6 7.91a16 16 0 0 0 10.09 10.09l1.45-1.22a2 2 0 0 1 2.11-.45 12.9 12.9 0 0 0 2.63.62A2 2 0 0 1 22 16.92z" fill="currentColor" />
+          </svg>
+          <div>
+            <div><strong>WhatsApp</strong></div>
+            <a class="mini" href="https://api.whatsapp.com/send?phone=558899048755" target="_blank" rel="noopener">+55 (88) 9904-8755</a>
+          </div>
+        </div>
+        <div class="info-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="currentColor" />
+          </svg>
+          <div>
+            <div><strong>Endereço</strong></div>
+            <div class="mini">R. Padre Corrêa, 1197 — Centro, Ipu — CE, 62250-000</div>
+            <div class="mini">Referência: em frente à Macavi de Ipu</div>
+          </div>
+        </div>
+        <div class="info-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm10 2c1.654 0 3 1.346 3 3v10c0 1.654-1.346 3-3 3H7c-1.654 0-3-1.346-3-3V7c0-1.654 1.346-3 3-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.5-2.75a1.25 1.25 0 100 2.5 1.25 1.25 0 000-2.5z" />
+          </svg>
+          <div>
+            <div><strong>Instagram</strong></div>
+            <a class="mini" href="https://instagram.com/oticavitorino.ipu" target="_blank" rel="noopener">@oticavitorino.ipu</a>
+          </div>
+        </div>
+
+        <div class="contact-cta" style="margin-top:12px">
+          <a class="cta" href="https://api.whatsapp.com/send?phone=558899048755" target="_blank" rel="noopener">Falar agora no WhatsApp</a>
+          <a class="badge" href="https://www.google.com/maps/search/?api=1&query=R.+Padre+Corr%C3%AAa,+1197+-+Centro,+Ipu+-+CE,+62250-000" target="_blank" rel="noopener">Abrir no Maps</a>
+        </div>
+      </div>
+      <div class="card" style="min-height:220px; display:grid; place-items:center; text-align:center">
+        <div>
+          <!-- Logo da Ótica Vitorino -->
+          <img src="otica.jpg" alt="Logo da Ótica Vitorino" style="width:80px; height:80px; border-radius:50%; margin:0 auto 12px auto; display:block; box-shadow:0 4px 12px rgba(0,0,0,.25)">
+
+
+          <div class="mini">Promoção válida apenas <strong>hoje</strong> — <span id="date-inline">03/09/2025</span></div>
+          <div class="mini" id="status-line" style="margin-top:6px">Disponível 🎉</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-wrap">
+      <div class="mini">© <span id="year"></span> Ótica Vitorino. Todos os direitos reservados.</div>
+      <div class="mini">Promoção válida somente hoje (03/09/2025). Consulte regulamento.</div>
+    </div>
+  </footer>
+
+  <!-- MODAL Regulamento -->
+  <dialog class="modal" id="modal-reg">
+    <div class="modal__card" role="document" aria-labelledby="reg-title">
+      <div class="modal__header">
+        <h4 id="reg-title" class="section-title" style="margin:0">Regulamento da Promoção</h4>
+        <button class="close" id="close-reg" aria-label="Fechar regulamento">Fechar</button>
+      </div>
+      <div class="mini" style="line-height:1.6">
+        <p><strong>1.</strong> Promoção válida <strong>exclusivamente no dia 03/09/2025</strong>, para clientes que realizarem consulta na Ótica Vitorino.</p>
+        <p><strong>2.</strong> Ao agendar e realizar a consulta, o(a) cliente estará automaticamente participando do <strong>sorteio de 1 (uma) Air Fryer Elgin Start Fry</strong>.</p>
+        <p><strong>3.</strong> Um único número de participação por CPF. Funcionários e familiares diretos não participam.</p>
+        <p><strong>4.</strong> O sorteio será realizado posteriormente, com divulgação no Instagram <strong> <a href="https://instagram.com/oticavitorino.ipu" target="_blank" rel="noopener">@oticavitorino.ipu</a> </strong> e contato via WhatsApp informado no agendamento.</p>
+        <p><strong>5.</strong> O prêmio deverá ser retirado na loja mediante apresentação de documento com foto.</p>
+        <p><strong>6.</strong> Imagens ilustrativas. Sujeito a disponibilidade. Em caso de dúvidas, fale com a nossa equipe.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    // --------- Configurações de promoção ---------
+    const WHATSAPP_LINK = "https://api.whatsapp.com/send?phone=558899048755";
+    const PROMO_DATE_ISO = "2025-09-03"; // 03/09/2025
+
+    // Datas de início/fim da promoção (horário local)
+    const promoStart = new Date(PROMO_DATE_ISO + "T00:00:00");
+    const promoEnd = new Date(PROMO_DATE_ISO + "T23:59:59.999");
+
+    // Função utilitária
+    const fmt = (d) => String(d.getDate()).padStart(2, '0') + "/" + String(d.getMonth() + 1).padStart(2, '0') + "/" + d.getFullYear();
+    const PROMO_LABEL = fmt(promoStart);
+
+    // Atualiza rótulos de data
+    document.getElementById("badge-date").textContent = PROMO_LABEL;
+    document.getElementById("date-inline").textContent = PROMO_LABEL;
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Elementos
+    const lblHoje = document.getElementById("label-hoje");
+    const statusLine = document.getElementById("status-line");
+
+    // Estado: disponível até o fim do dia da promoção
+    function updateState() {
+      const now = new Date();
+      const isEnded = now > promoEnd;
+
+      if (isEnded) {
+        lblHoje.textContent = "encerrada";
+        statusLine.textContent = "Promoção encerrada";
+        document.querySelectorAll('a.cta').forEach(a => {
+          a.setAttribute('aria-disabled', 'true');
+          a.style.filter = "grayscale(0.6)";
+          a.style.pointerEvents = "none";
+          a.style.opacity = "0.7";
+          a.title = "Promoção encerrada";
+        });
+      } else {
+        lblHoje.textContent = "somente hoje";
+        statusLine.textContent = "Disponível 🎉";
+        document.querySelectorAll('a.cta').forEach(a => {
+          a.removeAttribute('aria-disabled');
+          a.style.filter = "";
+          a.style.pointerEvents = "";
+          a.style.opacity = "";
+          a.title = "";
+        });
+      }
+    }
+    updateState();
+
+    // --------- Contador regressivo (até 23:59:59 do dia da promoção) ---------
+    const countdownEl = document.getElementById("countdown");
+    function updateCountdown() {
+      const now = new Date();
+      let diff = promoEnd - now;
+      if (diff < 0) diff = 0;
+      const h = Math.floor(diff / 36e5);               // horas totais (pode passar de 24)
+      const m = Math.floor((diff % 36e5) / 6e4);
+      const s = Math.floor((diff % 6e4) / 1e3);
+      countdownEl.textContent = diff > 0
+        ? `• termina em ${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`
+        : "• encerrada";
+    }
+    updateCountdown();
+    setInterval(() => { updateCountdown(); updateState(); }, 1000);
+
+    // --------- Menu hambúrguer ---------
+    const hamb = document.querySelector(".hamb");
+    const menu = document.getElementById("menu");
+    hamb.addEventListener("click", () => {
+      const opened = menu.classList.toggle("show");
+      hamb.setAttribute("aria-expanded", opened ? "true" : "false");
+    });
+    menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => menu.classList.remove("show")));
+
+    // --------- Modal Regulamento ---------
+    const modal = document.getElementById("modal-reg");
+    document.getElementById("open-reg").addEventListener("click", () => modal.showModal());
+    document.getElementById("open-reg-2").addEventListener("click", () => modal.showModal());
+    document.getElementById("close-reg").addEventListener("click", () => modal.close());
+    modal.addEventListener("click", (e) => { if (e.target === modal) modal.close(); });
+
+    // --------- Garantir links corretos do CTA ---------
+    document.querySelectorAll("#cta-top, .contact-cta .cta, .nav__links .cta").forEach(a => {
+      a.href = WHATSAPP_LINK;
+    });
+
+    // --------- Acessibilidade: skip hash focus suave ---------
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener("click", (e) => {
+        const id = link.getAttribute("href").slice(1);
+        if (!id) return;
+        const el = document.getElementById(id);
+        if (el) {
+          e.preventDefault();
+          el.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      })
+    });
+  </script>
+</body>
+
+</html>
